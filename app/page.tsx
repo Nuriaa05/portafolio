@@ -29,13 +29,24 @@ const skills = [
   { name: "React", image: "/skills/react.png" },
   { name: "Next.js", image: "/skills/nextjs.png" },
   { name: "Node.js", image: "/skills/nodejs.png" },
-  { name: "HTML/CSS", image: "/skills/htmlcss.png" },
+  { name: "Express", image: "/skills/express.svg" },
+  { name: "NestJS", image: "/skills/nestjs.svg" },
+  { name: "APIs REST", image: "/skills/rest-api.svg" },
+  { name: "Socket.IO", image: "/skills/socket-io.svg" },
+  { name: "Swagger", image: "/skills/swagger.svg" },
+  { name: "HTML5 / CSS3", image: "/skills/htmlcss.png" },
+  { name: "Vite", image: "/skills/vite.svg" },
   { name: "Tailwind CSS", image: "/skills/tailwind.png" },
+  { name: "Astro", image: "/skills/astro.svg" },
   { name: "MySQL", image: "/skills/mysql.svg" },
+  { name: "SQLite", image: "/skills/sqlite.svg" },
   { name: "PostgreSQL", image: "/skills/postgresql.png" },
+  { name: "TypeORM", image: "/skills/typeorm.svg" },
+  { name: "Sequelize", image: "/skills/sequelize.svg" },
   { name: "React Native", image: "/skills/react-native.svg" },
   { name: "Docker", image: "/skills/docker.png" },
   { name: "Git", image: "/skills/git.png" },
+  { name: "GitHub", image: "/skills/github.svg" },
 ]
 
 const projectMeta: Array<{
@@ -55,9 +66,14 @@ const projectMeta: Array<{
     demoUrl: "https://chaco-implantes.vercel.app/",
   },
   {
-    tags: ["NestJS", "Node.js", "TypeScript", "PostgreSQL", "Redis", "Docker", "Swagger", "Jest"],
-    image: "/projects/neutron-tecnologia-portada.png",
-    showDemoButton: true,
+    tags: ["React", "TypeScript", "Tailwind CSS", "NestJS", "SQLite"],
+    image: "/projects/vapesociety-portada.jpeg",
+    demoUrl: "https://vape-society-y356.vercel.app/",
+  },
+  {
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Meta Pixel"],
+    image: "/projects/codebalance-portada.jpeg",
+    demoUrl: "https://www.code-balance.tech/",
   },
 ]
 

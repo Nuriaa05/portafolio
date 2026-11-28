@@ -23,8 +23,8 @@ export const translations = {
       title: "About Me",
       available: "Available for work",
       paragraphs: [
-        "I am a Software Development Technician with a solid foundation in Frontend (React, JavaScript, HTML5, CSS3) and Backend (Node.js with Express). I trained at Instituto Educativo Económico Nacional and I am currently pursuing a Bachelor's Degree in Information Systems at UNNE.",
-        "I am passionate about creating functional, well-designed digital experiences. I apply Prompt Engineering and Artificial Intelligence methodologies as assistance tools for coding and UX/UI design. I have high adaptability, strong problem-solving skills, and I enjoy working in teams.",
+        "I'm a Software Development Technician currently pursuing a bachelor's degree in Information Systems. I have experience building full-stack web applications for personal and freelance projects. I maintain production systems and follow best practices to write clear code that's easy to update.",
+        "I'm passionate about creating functional, well-designed digital experiences. I adapt quickly, have strong problem-solving skills, and enjoy working in teams.",
       ],
       nameLabel: "Name",
       emailLabel: "Email",
@@ -55,9 +55,14 @@ export const translations = {
             "Institutional website for a healthcare company focused on prostheses, implants, and trauma instruments, with a catalog segmented by medical specialty, product gallery, events section, and direct WhatsApp contact. Focused on technical SEO, performance, and a mobile-first experience.",
         },
         {
-          title: "Neutron Tecnología SAS",
+          title: "VapeSociety",
           description:
-            "Online sales platform for technology services and products. Full development: database, server, interface, and production deployment. Includes order processing, automatic notifications, and tests for critical flows.",
+            "Business management web app for recording sales and purchases, tracking inventory, and managing customers and payments. The dashboard shows sales, profits, and stock alerts.",
+        },
+        {
+          title: "CodeBalance",
+          description:
+            "Agency website showcasing web development, automation, digital marketing, and financial strategy services. Visitors can reach the team directly via WhatsApp.",
         },
       ],
     },
@@ -129,8 +134,8 @@ export const translations = {
       title: "Sobre Mi",
       available: "Disponible para trabajar",
       paragraphs: [
-        "Soy una Técnica en Desarrollo de Software con base sólida en Frontend (React, JavaScript, HTML5, CSS3) y Backend (Node.js con Express). Me formé en el Instituto Educativo Económico Nacional y actualmente curso la Licenciatura en Sistemas de Información en la UNNE.",
-        "Me apasiona crear experiencias digitales funcionales y bien diseñadas. Aplico metodologías de Prompt Engineering e Inteligencia Artificial como herramienta de asistencia en codificación y diseño UX/UI. Tengo alta adaptabilidad, fuerte capacidad de resolución de problemas y disfruto trabajar en equipo.",
+        "Soy técnica en Desarrollo de Software y estudiante de la Licenciatura en Sistemas de Información. Tengo experiencia creando aplicaciones web full stack en proyectos propios y freelance. Mantengo sistemas en producción y aplico buenas prácticas para escribir código claro y fácil de actualizar.",
+        "Me apasiona crear experiencias digitales funcionales y bien diseñadas. Tengo alta adaptabilidad, fuerte capacidad de resolución de problemas y disfruto trabajar en equipo.",
       ],
       nameLabel: "Nombre",
       emailLabel: "Correo",
@@ -161,9 +166,14 @@ export const translations = {
             "Desarrollo de sitio institucional para empresa del sector salud (prótesis, implantes e instrumental traumatológico), con catálogo segmentado por especialidad médica, galería de productos, sección de eventos y contacto directo por WhatsApp. Foco en SEO técnico, performance y experiencia mobile-first.",
         },
         {
-          title: "Neutron Tecnología SAS",
+          title: "VapeSociety",
           description:
-            "Plataforma de ventas online para servicios y artículos tecnológicos. Desarrollo completo: base de datos, servidor, interfaz y deploy en producción. Incluye procesamiento de pedidos, notificaciones automáticas y pruebas sobre los flujos críticos.",
+            "Aplicación web de gestión comercial para registrar ventas y compras, controlar el inventario y gestionar clientes y cobranzas. El panel muestra ventas, ganancias y alertas de stock.",
+        },
+        {
+          title: "CodeBalance",
+          description:
+            "Sitio web de una agencia que ofrece desarrollo web, automatización, marketing digital y estrategia financiera. Presenta sus servicios y permite consultar por WhatsApp.",
         },
       ],
     },

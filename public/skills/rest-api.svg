@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>APIs REST</title>
+  <g fill="none" stroke="#C084FC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="7" y="10" width="34" height="28" rx="5"/>
+    <path d="M7 17h34M20 23l-4 4 4 4m8-8 4 4-4 4"/>
+  </g>
+</svg>
